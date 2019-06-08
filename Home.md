@@ -3,5 +3,5 @@ This repository contains the links to explanations of all topics that I once fou
 Contributions are Welcome!
 
 Refer to Topics Below:
-* Computer Science
-* Mathematics
+* [Computer Science](https://github.com/Anurag14/awesome-explanations/wiki/Computer-Science)
+* [Mathematics](https://github.com/Anurag14/awesome-explanations/wiki/Mathematics)
