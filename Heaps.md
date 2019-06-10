@@ -1,6 +1,10 @@
-Important code for heaps:
+Important code for heaps based on CLRS:
 ```python
 def maxheapify(A,heapsize,i):
+""" 
+The following function makes use fact that the input is root where the max heap 
+property is violated and rest of sub trees are max trees. complexity O(lgn)
+"""
   left = 2*i+1
   right = 2*i+2
   current=i
@@ -14,6 +18,11 @@ def maxheapify(A,heapsize,i):
   return 
 
 def build_maxheap(A,heapsize):
+"""
+This function is a implementation to build a heap in a bottom up fashion 
+It exploits facts that roots are trivially heaps and starts from n/2 building 
+heaps ground up. Complexity O(n) 
+"""
   start = int(heapsize/2-1)
   for i in range(start,-1,-1):
     maxheapify(A,heapsize,i)
@@ -22,6 +31,9 @@ def build_maxheap(A,heapsize):
 
 
 def heapsort(A):
+"""
+This is a heap based inplace sorting routine with complexity of O(nlgn)
+"""
   heapsize=len(A)
   build_maxheap(A,heapsize)
   for i in range(len(A),0,-1):
