@@ -19,7 +19,7 @@ def quicksort(A,p,r):
 A=[3,4,0,10,26,18,17,9,9,18,32,6,8,4,5,2]
 quicksort(A,0,len(A)-1)
 ```
-The QUICKSORT algorithm of Section 7.1 contains two recursive calls to itself.
+The QUICKSORT algorithm of above Section contains two recursive calls to itself.
 After the call to PARTITION, the left subarray is recursively sorted and then the
 right subarray is recursively sorted. The second recursive call in QUICKSORT
 is not really necessary; it can be avoided by using an iterative control structure.
