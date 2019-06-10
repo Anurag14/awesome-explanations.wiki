@@ -27,7 +27,7 @@ This technique, called tail recursion, is provided automatically by good compile
 Consider the following version of quicksort, which simulates tail recursion
 ```python
 def quicksort(A,p,r):
-  if p<r:
+  while p<r:
     q=partition(A,p,r)
     quicksort(A,p,q-1)
     p=q+1
