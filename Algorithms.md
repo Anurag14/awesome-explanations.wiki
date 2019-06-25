@@ -3,3 +3,4 @@ List of topics in Algorithms:
 * [Heaps](https://github.com/Anurag14/awesome-explanations/wiki/Heaps)
 * [Divide and Conquer](https://github.com/Anurag14/awesome-explanations/wiki/Divide-and-Conquer)
 * [Order Statistics](https://github.com/Anurag14/awesome-explanations/wiki/Order-Statistics)
+* [Dynamic Programming](https://github.com/Anurag14/awesome-explanations/wiki/Dynamic-Programming)
