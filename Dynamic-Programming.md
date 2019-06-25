@@ -1,1 +1,1 @@
-* [Rod Cutting]()
+* [Rod Cutting](https://github.com/Anurag14/awesome-explanations/wiki/Rod-Cutting)
