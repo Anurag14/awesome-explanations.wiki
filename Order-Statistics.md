@@ -19,9 +19,8 @@ B=[1, 7, 3, 4, 5, 6, 7, 8, 17, 20, 15, 19]
 def select(A,p,r,i):
   if p == r:
     return A[p]
-  print(A,p,r,i)
   q = partition(A,p,r)
-  k = q-p+1
+  k = q-p
   if i == k:
     return A[i]
   elif i < k:
