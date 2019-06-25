@@ -1,3 +1,4 @@
+```python
 # selection procdeure 
 def partition(A,p,r):
   pivot = A[r]
@@ -30,3 +31,4 @@ def select(A,p,r,i):
 
 for i in range(1,len(A)):
   print(i,select(A, 1, len(A)-1, i))
+```
